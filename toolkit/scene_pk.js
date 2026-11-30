@@ -125,7 +125,7 @@ function shotA(c,t){ const z=1.04+0.04*Math.min(t,6)/6;
  c.fillStyle='rgba(255,200,130,.25)'; c.fillRect(960,820,6,700);
  c.restore(); }
 // J: Urwald/Berge – Franzosen graben, Regen, Schlamm
-function shotJ(c,t){ const u=pr(t,TS('s5',-0.3),TS('s8',0)-TS('s5',-0.3)); const px=u*260;
+function shotJ(c,t){ const u=pr(t,TS('s6',-0.3),TS('s8',0)-TS('s6',-0.3)); const px=u*260;
  const dusk=pr(t,TS('s7',0),1.5);
  skyGrad(c,[mixc('#9FB7C2','#3A3446',dusk),mixc('#D8E2D8','#6E5A62',dusk),mixc('#B9C9B5','#4A4A4A',dusk)],0,1200);
  c.drawImage(JUNGLE.far,-700-px*.3,-40); c.globalAlpha=.75; c.drawImage(MIST,-600-px*.5-t*6,560); c.globalAlpha=1; c.drawImage(JUNGLE.mid,-600-px*.6,0);
@@ -162,7 +162,7 @@ function lvl(k,t){ return kf(LV[k],t)[0]; }
 // Schiffsposition (x, Kammer-Index oder See/Meer)
 const SHIPX=[["s8",0,150],["s11",-0.2,330],["s11@Schleuse",0.3,535],["s13",0,535],["s13",0.15,665],["s13",0.55,665],["s13",0.6,795],["s13",0.95,795],["s13@See",0.2,1500],["s13@anderen",0,2205],["s13@anderen",0.45,2205],["s13@drei",0,2445],["s13@drei",0.45,2445],["s13@Stufen",0,2575],["s13@hinunter",0.6,2575],["s14",0,2900],["end",0,3300]];
 function shipXY(t){ const x=kf(SHIPX,t)[0]; let y=SEA; for(let k=0;k<CH_.length;k++){ const c_=CH_[k]; if(x>=c_[0]&&x<c_[1]){ y=L(c_[2],c_[3],lvl(k,t)); return [x,y]; } } if(x>=860&&x<2140) y=LAKE; return [x,y]; }
-const XCAM=[["s8",-0.3,1500,860,0.32],["s8",0.6,1500,860,0.32],["s9",0,1500,780,0.34],["s10",0,700,820,0.55],["s10@Haus",0.2,640,860,0.62],["s11",0,520,1030,1.0],["s11@Becken",0.3,535,1010,2.2],["s12@oben",0.4,535,990,2.2],["s13",0,560,980,1.2],["s13",0.4,700,900,0.75],["s13@See",0,1500,820,0.34],["s13@hinunter",0,2450,850,0.62],["s14",0,2575,950,1.1],["s14@leeren",0,2600,960,1.6],["s15",0,2720,1040,1.1],["s16",0,2600,960,1.2],["s17",0,1600,780,0.4],["s18",0,1500,800,0.34],["s19",0,1500,800,0.34]];
+const XCAM=[["s8",-0.3,1500,860,0.32],["s8",0.6,1500,860,0.32],["s9",0,1500,780,0.34],["s10",0,700,820,0.55],["s10@Haus",0.2,640,860,0.62],["s11",0,520,1030,1.0],["s11@Becken",0.3,535,1010,2.2],["s12@oben",0.4,535,990,2.2],["s13",0,560,980,1.2],["s13",0.4,700,900,0.75],["s13@See",0,1500,820,0.34],["s13@hinunter",0,2450,850,0.62],["s14",0,2575,950,1.1],["s14@leeren",0,2600,960,1.6],["s15",0,2720,1040,1.1],["s17",0,1600,780,0.4],["s18",0,1500,800,0.34],["s19",0,1500,800,0.34]];
 function shotX(c,t){ const [cx,cy,z]=kf(XCAM,t,2);
  skyGrad(c,['#13324D','#3E6A86','#E5A36A','#F3C98A'],0,1300);
  rg(c,880,1080,420,'rgba(255,220,160,.55)','rgba(255,180,100,0)');
@@ -194,7 +194,7 @@ function shotX(c,t){ const [cx,cy,z]=kf(XCAM,t,2);
  if(fl>0){ const r=rnd(19); for(let i=0;i<140;i++){ const ph=(t*0.9+r())%1; const x=2640+ph*520, y=SEA-20+ph*ph*60+(r()-.5)*40; c.fillStyle=`rgba(${180+r()*60|0},235,255,${fl*(1-ph)*.9})`; c.beginPath(); c.ellipse(x,y,6+r()*12,3+r()*4,0.2,0,7); c.fill(); }
   c.save(); c.globalAlpha=fl; c.strokeStyle=CYAN; c.lineWidth=10; c.lineCap='round'; c.beginPath(); c.moveTo(2660,SEA-40); c.quadraticCurveTo(2780,SEA-30,2860,SEA+10); c.stroke(); c.beginPath(); c.moveTo(2830,SEA-14); c.lineTo(2866,SEA+12); c.lineTo(2830,SEA+30); c.stroke(); c.restore(); }
  // Schwerkraft-Pfeil (s16)
- const gv=pr(t,TS('s16@Gewicht',-0.4),0.4)*(1-pr(t,TS('s17@See'),0.4)); if(gv>0){ c.save(); c.globalAlpha=gv; c.strokeStyle='#FFD27A'; c.lineWidth=10; c.lineCap='round'; c.beginPath(); c.moveTo(2400,LAKE+20); c.quadraticCurveTo(2520,850,2700,SEA-10); c.stroke(); c.beginPath(); c.moveTo(2660,SEA-40); c.lineTo(2702,SEA-8); c.lineTo(2650,SEA+6); c.stroke(); c.restore(); }
+ const gv=pr(t,TS('s15@weg',0.3),0.4)*(1-pr(t,TS('s17@See'),0.4)); if(gv>0){ c.save(); c.globalAlpha=gv; c.strokeStyle='#FFD27A'; c.lineWidth=10; c.lineCap='round'; c.beginPath(); c.moveTo(2400,LAKE+20); c.quadraticCurveTo(2520,850,2700,SEA-10); c.stroke(); c.beginPath(); c.moveTo(2660,SEA-40); c.lineTo(2702,SEA-8); c.lineTo(2650,SEA+6); c.stroke(); c.restore(); }
  c.restore();
  // 80 Schwimmbecken (s19)
  const pl=pr(t,TS('s19',-0.2),0.4); if(pl>0){ c.save(); c.globalAlpha=pl; c.fillStyle='rgba(4,16,28,.72)'; c.fillRect(0,0,1080,1920);
@@ -204,7 +204,7 @@ function shotX(c,t){ const [cx,cy,z]=kf(XCAM,t,2);
 }
 // M: Karte (s2 Panama-Zoom, s3–s4 Amerika)
 const MCAM=[["s2",-0.4,560,380,1.6],["s2",1.2,560,380,1.25],["s3",-0.2,560,390,1.1]];
-const ACAM=[["s3",-0.2,440,420,1.0],["s3",0.6,420,560,0.85],["s4",0.4,440,560,0.85],["s5",0,440,420,1.3]];
+const ACAM=[["s3",-0.2,440,420,1.0],["s3",0.6,420,560,0.85],["s4",0.4,440,560,0.85],["s6",0,440,420,1.3]];
 function shotM(c,t){ const cam=kf(MCAM,t,2); panamaMap(c,t,cam,1,{canal:eio(pr(t,TS('s2@verbindet',-0.2),1.6))});
  // Ozean-Labels
  c.fillStyle='rgba(255,255,255,.85)'; c.font='800 34px JBM'; const la=pr(t,TS('s2@Atlantik',-0.2),0.3); c.globalAlpha=la; c.fillText('ATLANTIK',120,620); c.globalAlpha=pr(t,TS('s2@Pazifik',-0.2),0.3); c.fillText('PAZIFIK',640,1250); c.globalAlpha=1; }
@@ -213,7 +213,7 @@ function shotAm(c,t){ const cam=kf(ACAM,t,2); amMap(c,t,cam,{horn:pr(t,TS('s3@um
 const NCAM=[["s20",-0.4,560,400,1.25],["s21",0,560,420,1.15]];
 function shotN(c,t){ const cam=kf(NCAM,t,2); const ships=[]; for(let i=0;i<16;i++) ships.push(((t*0.08+i/16)%1)); panamaMap(c,t,cam,2,{canal:1,glowCol:'rgba(255,210,140,.8)',ships}); }
 // D: Dürre (Karte Tag, See schrumpft) + Stau draußen
-const DCAM=[["s21",-0.2,560,380,1.3],["s22",0,520,330,1.9],["s23",0,620,520,1.6],["s23@draußen",0,680,580,2.4],["s24",0,560,400,1.3]];
+const DCAM=[["s21",-0.2,560,380,1.3],["s22",0,520,330,1.9],["s23",0,620,520,1.6],["s23@draußen",0,680,580,2.4],["s26",0,560,400,1.3]];
 const QUEUE=(()=>{ const r=rnd(91), a=[]; for(let i=0;i<110;i++) a.push([GEO.panama[0]+40+r()*260, GEO.panama[1]+60+r()*240, r()*6]); return a; })();
 function shotD(c,t){ const cam=kf(DCAM,t,2); const dry=eio(pr(t,TS('s22@wenig',-0.6),1.6)); const q=pr(t,TS('s23@draußen',-0.2),1.2);
  panamaMap(c,t,cam,0,{canal:1,lake:1-0.75*dry,dry,cloudA:0.4*(1-dry),glowCol:'rgba(127,227,255,.6)',extra:(g,z)=>{ const n=Math.floor(q*QUEUE.length); for(let i=0;i<n;i++){ const s=QUEUE[i]; shipTop(g,s[0],s[1],0.32,s[2]); } }});
@@ -255,7 +255,7 @@ function shotW(c,t){ const cam=kf(WCAM,t,2); const pw=pr(t,TS('s26@trinkt',-0.3)
   if(t<aM1) comp(shotA,t,1-kAM,1+0.8*kAM,540,1000,10*kAM,0);
   const [mA0,mA1,kMA]=tr('s3',-0.3,'s3',0.3);
   if(t>aM0&&t<mA1) comp(shotM,t,kAM*(1-kMA),L(1.4,1,kAM)*L(1,0.6,kMA),540,960,(1-kAM)*8,0);
-  const [aJ0,aJ1,kAJ]=tr('s5',-0.35,'s5',0.35);
+  const [aJ0,aJ1,kAJ]=tr('s6',-0.35,'s6',0.35);
   if(t>mA0&&t<aJ1) comp(shotAm,t,kMA*(1-kAJ),L(1.5,1,kMA),540,960,kAJ*10,0);
   const [jX0,jX1,kJX]=tr('s8',-0.35,'s8',0.4);
   if(t>aJ0&&t<jX1) comp(shotJ,t,kAJ*(1-kJX),L(1.15,1,kAJ),540,960,kJX*8,-300*kJX);
@@ -263,10 +263,8 @@ function shotW(c,t){ const cam=kf(WCAM,t,2); const pw=pr(t,TS('s26@trinkt',-0.3)
   if(t>jX0&&t<xN1) comp(shotX,t,kJX*(1-kXN),L(1.1,1,kJX),540,960,kXN*8,300*(1-kJX));
   const [nD0,nD1,kND]=tr('s21',-0.3,'s21',0.4);
   if(t>xN0&&t<nD1) comp(shotN,t,kXN*(1-kND),L(1.3,1,kXN),540,960,0,0);
-  const [dQ0,dQ1,kDQ]=tr('s25',-0.4,'s25',0.3);
-  if(t>nD0&&t<dQ1) comp(shotD,t,kND*(1-kDQ),1,540,960,kDQ*10,0);
   const [qW0,qW1,kQW]=tr('s26',-0.35,'s26',0.35);
-  if(t>dQ0&&t<qW1) comp(shotQ,t,kDQ*(1-kQW),L(1.2,1,kDQ),540,1100,kQW*10,0);
+  if(t>nD0&&t<qW1) comp(shotD,t,kND*(1-kQW),1,540,960,kQW*8,0);
   if(t>qW0) comp(shotW,t,kQW,L(1.3,1,kQW),540,960,0,0);
   // Post
   X.setTransform(1,0,0,1,0,0); X.filter='none';

@@ -30,18 +30,18 @@ B = [
  ("s2", 0, HOOK, "Der Panamakanal verbindet auf rund *80* *Kilometern* den *Atlantik* mit dem *Pazifik.*", None),
  ("s3", 0, "", "Vor dem Kanal fuhren Schiffe von *New* *York* nach *San* *Francisco* um ganz *Südamerika* – rund *zwei* *Monate.*", None),
  ("s4", 0, "", "Heute dauert die Fahrt durch den Kanal *acht* *bis* *zehn* *Stunden.*", None),
- ("s5", 0, "", "Doch mitten in Panama liegen *Berge.*", None),
+
  ("s6", 0, "", "Die *Franzosen* versuchten es ab *1881* mit einem Graben auf *Meereshöhe* – quer durch die *Berge.*", None),
  ("s7", 0, "", "Nach *acht* *Jahren* gaben sie auf: *pleite,* und über *20.000* *Arbeiter* waren an Krankheiten wie *Malaria* gestorben.", None),
  ("s8", 0, "", "Die *Amerikaner* hatten eine andere Idee: weniger tief graben – und die Schiffe stattdessen *anheben.*", None),
  ("s9", 0, "", "Dafür stauten sie einen *Fluss* zu einem riesigen *See* auf, dem *Gatúnsee.*", None),
  ("s10", 0, "", "Er liegt *26* *Meter* über dem Meer – so hoch wie ein *Haus* mit *acht* *Stockwerken.*", None),
  ("s11", 0, "", "Um hinaufzukommen, fährt das Schiff in eine *Schleuse:* ein riesiges *Becken* mit *Toren.*", None),
- ("s12", 0, "", "Die *Tore* *schließen,* Wasser aus dem See *strömt* *hinein* – und das Schiff *schwimmt* nach *oben.*", None),
+ ("s12", 0, "", "*Wasser* aus dem See *strömt* *hinein* – und das Schiff *schwimmt* nach *oben.*", None),
  ("s13", 0, "", "*Drei* *Stufen* hoch, über den *See,* auf der anderen Seite drei Stufen *hinunter.*", None),
  ("s14", 0, "", "Und jetzt kommt der *Haken:* Um eine Schleuse wieder zu *leeren* – für das nächste Schiff oder auf dem Weg nach unten, lässt man das Wasser *ab.*", None),
  ("s15", 0, "", "Es fließt bergab ins *Meer* – und ist *weg.*", None),
- ("s16", 0, "", "Gepumpt wird dabei *nichts:* Das Wasser fließt nur durch sein *Gewicht.*", None),
+
  ("s17", 0, "", "Deshalb kann es nur von *oben* kommen – aus dem *See.*", None),
  ("s18", 0, "", "Und der ist *Süßwasser.*", None),
  ("s19", 0, "", "Pro Schiff rund *200* *Millionen* *Liter* – genau die *80* *Schwimmbecken* vom Anfang.", None),
@@ -49,8 +49,8 @@ B = [
  ("s21", 0, "", "Den See füllt nur der *Regen.*", None),
  ("s22", 0, "", "*2023* regnete es viel zu *wenig.*", None),
  ("s23", 0, "", "Statt *36* Schiffen am Tag durften nur noch gut *20* durch, draußen *stauten* sich über *100.*", None),
- ("s24", 0, "", "*2026* wurde das Wasser wieder *knapp.*", None),
- ("s25", 0, "", "Plätze in der Warteschlange wurden *versteigert* – laut Medienberichten für bis zu *5,3* *Millionen* *Dollar.*", None),
+
+
  ("s26", 0, "", "Und aus dem Gatúnsee und einem kleineren Stausee daneben *trinkt* auch mehr als die *Hälfte* der *Menschen* in *Panama.*", None),
  ("s27", 0, "", "Deshalb soll ein *neuer* *Stausee* den Gatúnsee *nachfüllen* – für rund *1,5* *Milliarden* *Dollar.*", None),
 ]
@@ -137,7 +137,7 @@ def big_(inner, i, o, y=620, d=0, sfx="glass"):
 stage.append(el(f'<div class="chip mono" style="font-size:28px;border-color:{PURL};color:{PUR}">MEGA-PROJEKTE · FOLGE 4</div>', 40, OY, A("s1", "s2", -1.0) + ' data-sfx="none"', 1000, CENTER))
 stage.append(big_(f'<div class="huge2">{cnt(80, "s2@Kilometern", 0, -0.1)}<span style="font-size:110px"> KM</span></div><div class="mono kick">ATLANTIK ↔ PAZIFIK</div>', "s2@Kilometern", "s3", 330, -0.2))
 stage.append(chip_("🚢 UM SÜDAMERIKA: ≈ 2 MONATE", "s3@Monate", "s4", "#C2502E", "marker", OY, 32, -0.2))
-stage.append(chip_("⚡ DURCH DEN KANAL: 8–10 STUNDEN", "s4@acht", "s5", "#0E7C93", "glass", OY, 32, -0.1))
+stage.append(chip_("⚡ DURCH DEN KANAL: 8–10 STUNDEN", "s4@acht", "s6", "#0E7C93", "glass", OY, 32, -0.1))
 stage.append(chip_("🇫🇷 1881: GRABEN AUF MEERESHÖHE", "s6@1881", "s7", "#2E4A8A", "marker", OY, 30, -0.1))
 stage.append(el('<div class="stamp2 mono">PLEITE</div>', 0, 760, A("s7@pleite", "s8", -0.05), 1080, CENTER))
 stage.append(chip_("ÜBER 20.000 TOTE (MALARIA, GELBFIEBER)", "s7@20000", "s8", RED, "marker", OY, 28, -0.1))
@@ -148,8 +148,7 @@ stage.append(chip_("SCHLEUSE = BECKEN MIT TOREN", "s11@Schleuse", "s12", PUR, "m
 stage.append(chip_("WASSER REIN → SCHIFF STEIGT", "s12@strömt", "s13", "#0E7C93", "glass", OY, 32, -0.1))
 stage.append(chip_("3 STUFEN HOCH · SEE · 3 STUFEN RUNTER", "s13@Drei", "s14", INK_, "marker", OY, 28, 0))
 stage.append(chip_("⚠ DER HAKEN", "s14@Haken", "s14@leeren", RED, "marker", OY, 34, -0.1))
-stage.append(chip_("WASSER ABLASSEN → INS MEER", "s14@ab", "s16", "#0E7C93", "marker", OY, 32, -0.2))
-stage.append(chip_("KEINE PUMPEN – NUR SCHWERKRAFT", "s16@nichts", "s17", "#B07A1E", "marker", OY, 30, -0.1))
+stage.append(chip_("WASSER ABLASSEN → INS MEER", "s14@ab", "s17", "#0E7C93", "marker", OY, 32, -0.2))
 stage.append(chip_("WASSER KOMMT VON OBEN: AUS DEM SEE", "s17@See", "s18", "#0E7C93", "marker", OY, 28, -0.2))
 stage.append(chip_("💧 SÜSSWASSER", "s18@Süßwasser", "s19", "#0E7C93", "glass", OY, 36, -0.2))
 stage.append(big_(f'<div class="huge2" style="font-size:150px">≈ {cnt(200, "s19@200", 0, -0.1)}<span style="font-size:80px"> MIO. L</span></div><div class="mono kick">PRO SCHIFF = 80 OLYMPIABECKEN</div>', "s19@200", "s20", 300, -0.2))
@@ -157,14 +156,11 @@ stage.append(big_(f'<div class="huge2" style="font-size:170px">{cnt(13000, "s20@
 stage.append(chip_("🌧 NACHSCHUB NUR VOM REGEN", "s21@Regen", "s22", "#0E7C93", "marker", OY, 32, -0.2))
 stage.append(chip_("☀ 2023: DÜRRE (EL NIÑO)", "s22@2023", "s23", "#C2502E", "marker", OY, 32, -0.1))
 stage.append(big_(f'<div class="huge2" style="font-size:150px"><span style="opacity:.55">36 →</span> {cnt(20, "s23@20", 0, -0.1)}</div><div class="mono kick">SCHIFFE PRO TAG</div>', "s23@20", "s23@draußen", 330, -0.3))
-stage.append(chip_("ÜBER 100 SCHIFFE IM STAU", "s23@stauten", "s24", RED, "marker", OY, 32, -0.2))
-stage.append(chip_("2026: WIEDER KNAPP", "s24@2026", "s25", "#C2502E", "marker", OY, 32, -0.1))
-stage.append(big_('<div class="huge2" style="font-size:170px">5,3 MIO $</div><div class="mono kick">FÜR EINEN PLATZ IN DER SCHLANGE</div>', "s25@5,3", "s26", 330, -0.2))
-stage.append(note_("LAUT MEDIENBERICHTEN (2026)", "s25@5,3", "s26", 1236, 0))
+stage.append(chip_("ÜBER 100 SCHIFFE IM STAU", "s23@stauten", "s26", RED, "marker", OY, 32, -0.2))
 stage.append(chip_("TRINKWASSER FÜR > 50 % IN PANAMA", "s26@Hälfte", "s27", "#0E7C93", "marker", OY, 30, -0.2))
 stage.append(chip_("NEUER STAUSEE (RÍO INDIO, GEPLANT)", "s27@Stausee", "s27@Milliarden", PUR, "marker", OY, 28, -0.1))
 stage.append(big_('<div class="huge2" style="font-size:150px">≈ 1,5 MRD $</div>', "s27@Milliarden", "end", 330, -0.2))
-stage.append(note_("ILLUSTRATION · SCHEMATISCH · KARTE: NATURAL EARTH", "s2", "s25", 1236, 0))
+stage.append(note_("ILLUSTRATION · SCHEMATISCH · KARTE: NATURAL EARTH", "s2", "s26", 1236, 0))
 
 # Karte (Natural Earth 50m, Public Domain) -> geo.json via geo_stadt.py
 GEOJS = json.load(open("geo.json"))
