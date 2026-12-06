@@ -19,9 +19,9 @@ pw,ph=im.size; scale=960/pw
 l1,l2,l3=cfg["title"]
 html=f'''<div class="bg">
 <div class="a" style="left:0;width:1080px;top:228px;display:flex;justify-content:center">{sized(logo,380)}</div>
-<div class="a h1" style="left:0;width:1080px;top:330px;text-align:center;font-size:92px;white-space:nowrap">{l1}</div>
+<div class="a h1" style="left:0;width:1080px;top:330px;text-align:center;font-size:{cfg.get("small",92)}px;white-space:nowrap">{l1}</div>
 <div class="a h1" style="left:0;width:1080px;top:440px;text-align:center;font-size:{cfg.get("big",170)}px;letter-spacing:-.055em;color:{PUR};white-space:nowrap">{l2}</div>
-<div class="a h1" style="left:0;width:1080px;top:622px;text-align:center;font-size:92px;white-space:nowrap">{l3}</div>
+<div class="a h1" style="left:0;width:1080px;top:622px;text-align:center;font-size:{cfg.get("small",92)}px;white-space:nowrap">{l3}</div>
 <div class="mm" style="left:60px;top:765px;width:960px;height:445px;overflow:hidden"><img src="data:image/png;base64,{b64}" style="width:960px;height:{ph*scale:.0f}px;position:absolute;left:0;top:{(445-ph*scale)/2:.0f}px"/>{cfg.get("stamp","")}</div>
 <div class="a" style="left:50px;top:1250px;width:280px">{sized(ns["robot"]("t-",eye="wow"),280)}</div>
 <div class="bub" style="left:330px;top:1270px;width:690px">{cfg["bubble"]}</div>
