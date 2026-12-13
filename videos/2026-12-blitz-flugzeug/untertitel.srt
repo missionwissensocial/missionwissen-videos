@@ -1,0 +1,167 @@
+1
+00:00:00,000 --> 00:00:00,862
+Dein Flugzeug wird vom
+
+2
+00:00:00,862 --> 00:00:01,726
+Blitz getroffen.
+
+3
+00:00:01,846 --> 00:00:02,615
+Was passiert jetzt mit
+
+4
+00:00:02,615 --> 00:00:03,080
+dir?
+
+5
+00:00:03,200 --> 00:00:04,802
+Fast immer: gar nichts.
+
+6
+00:00:04,923 --> 00:00:05,846
+Dabei passiert das jedem
+
+7
+00:00:05,846 --> 00:00:07,323
+Verkehrsflugzeug etwa einmal pro
+
+8
+00:00:07,323 --> 00:00:07,879
+Jahr.
+
+9
+00:00:08,000 --> 00:00:08,800
+Der Blitz schlägt oft
+
+10
+00:00:08,800 --> 00:00:09,538
+vorne an der Nase
+
+11
+00:00:09,538 --> 00:00:10,095
+ein.
+
+12
+00:00:10,214 --> 00:00:10,891
+Warum landet er nicht
+
+13
+00:00:10,891 --> 00:00:11,323
+bei dir in der
+
+14
+00:00:11,323 --> 00:00:12,003
+Kabine?
+
+15
+00:00:12,122 --> 00:00:12,984
+Weil die Außenhaut aus
+
+16
+00:00:12,984 --> 00:00:13,788
+Metall ist.
+
+17
+00:00:13,907 --> 00:00:15,323
+Moderne Rümpfe aus Kohlefaser
+
+18
+00:00:15,323 --> 00:00:16,277
+haben dafür ein feines
+
+19
+00:00:16,277 --> 00:00:16,987
+Metallgitter.
+
+20
+00:00:17,108 --> 00:00:18,091
+Durch Metall kommt Strom
+
+21
+00:00:18,091 --> 00:00:18,954
+viel leichter als durch
+
+22
+00:00:18,954 --> 00:00:20,434
+Luft, Sitze oder Menschen.
+
+23
+00:00:20,553 --> 00:00:21,353
+Also läuft der Blitz
+
+24
+00:00:21,353 --> 00:00:22,123
+außen über die Hülle
+
+25
+00:00:22,123 --> 00:00:22,833
+um dich herum.
+
+26
+00:00:22,954 --> 00:00:23,754
+Am Heck oder an
+
+27
+00:00:23,754 --> 00:00:25,045
+einer Flügelspitze springt er
+
+28
+00:00:25,045 --> 00:00:25,972
+zurück in die Luft.
+
+29
+00:00:26,091 --> 00:00:27,015
+Innen bist du geschützt
+
+30
+00:00:27,015 --> 00:00:27,815
+wie in einem Käfig
+
+31
+00:00:27,815 --> 00:00:28,434
+aus Metall.
+
+32
+00:00:28,553 --> 00:00:29,231
+Das nennt man einen
+
+33
+00:00:29,231 --> 00:00:30,341
+Faradayschen Käfig.
+
+34
+00:00:30,461 --> 00:00:31,353
+Du siehst höchstens einen
+
+35
+00:00:31,353 --> 00:00:32,409
+hellen Blitz und hörst
+
+36
+00:00:32,409 --> 00:00:33,171
+einen Knall.
+
+37
+00:00:33,292 --> 00:00:34,156
+Und der Treibstoff?
+
+38
+00:00:34,277 --> 00:00:34,954
+Die Tanks sind so
+
+39
+00:00:34,954 --> 00:00:36,000
+gebaut, dass kein Funke
+
+40
+00:00:36,000 --> 00:00:36,679
+hineinkommt.
+
+41
+00:00:36,799 --> 00:00:37,753
+Nach der Landung prüfen
+
+42
+00:00:37,753 --> 00:00:39,131
+Techniker das Flugzeug trotzdem.
