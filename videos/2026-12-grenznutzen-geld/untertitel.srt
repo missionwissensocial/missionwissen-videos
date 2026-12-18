@@ -1,0 +1,279 @@
+1
+00:00:00,000 --> 00:00:00,892
+Wie viel Geld macht
+
+2
+00:00:00,892 --> 00:00:01,385
+glücklich?
+
+3
+00:00:01,506 --> 00:00:02,765
+Betrachten wir ein Diagramm.
+
+4
+00:00:02,765 --> 00:00:04,057
+Auf der waagerechten x-Achse
+
+5
+00:00:04,057 --> 00:00:05,041
+steht das Vermögen, über
+
+6
+00:00:05,041 --> 00:00:05,857
+das jemand verfügt.
+
+7
+00:00:05,977 --> 00:00:07,455
+Auf der vertikalen y-Achse
+
+8
+00:00:07,455 --> 00:00:08,993
+der persönliche Nutzen also
+
+9
+00:00:08,993 --> 00:00:09,977
+wie viel Zufriedenheit er
+
+10
+00:00:09,977 --> 00:00:10,574
+daraus zieht.
+
+11
+00:00:10,695 --> 00:00:11,618
+Die ersten Euro sichern
+
+12
+00:00:11,618 --> 00:00:13,403
+das Nötigste: Essen, Miete,
+
+13
+00:00:13,403 --> 00:00:15,082
+Heizung. Jeder Euro zählt
+
+14
+00:00:15,082 --> 00:00:16,097
+die Kurve steigt steil
+
+15
+00:00:16,097 --> 00:00:16,274
+an.
+
+16
+00:00:16,394 --> 00:00:17,256
+Mit mehr Geld heben
+
+17
+00:00:17,256 --> 00:00:18,579
+wir unseren Lebensstandard: ein
+
+18
+00:00:18,579 --> 00:00:19,718
+neues Handy, ein eigenes
+
+19
+00:00:19,718 --> 00:00:21,687
+Auto, eine Fernreise, irgendwann
+
+20
+00:00:21,687 --> 00:00:22,704
+ein Haus. Die Kurve
+
+21
+00:00:22,704 --> 00:00:24,336
+steigt weiter aber flacher.
+
+22
+00:00:24,457 --> 00:00:25,257
+Dann gönnen wir uns
+
+23
+00:00:25,257 --> 00:00:27,204
+Luxus: teure Uhren, Schmuck,
+
+24
+00:00:27,204 --> 00:00:28,432
+einen Sportwagen. Oder wir
+
+25
+00:00:28,432 --> 00:00:29,356
+legen Geld an, weil
+
+26
+00:00:29,356 --> 00:00:30,155
+uns nichts Dringendes mehr
+
+27
+00:00:30,155 --> 00:00:31,396
+fehlt. Die Kurve flacht
+
+28
+00:00:31,396 --> 00:00:32,107
+immer weiter ab.
+
+29
+00:00:32,228 --> 00:00:33,365
+Dieses Phänomen nennt man
+
+30
+00:00:33,365 --> 00:00:35,468
+abnehmenden Grenznutzen: Jeder zusätzliche
+
+31
+00:00:35,468 --> 00:00:36,759
+Euro bringt weniger Nutzen
+
+32
+00:00:36,759 --> 00:00:37,898
+als der vorherige weil
+
+33
+00:00:37,898 --> 00:00:38,759
+er ein immer weniger
+
+34
+00:00:38,759 --> 00:00:39,942
+dringendes Bedürfnis erfüllt.
+
+35
+00:00:40,061 --> 00:00:41,231
+Zoomen wir nun heraus.
+
+36
+00:00:41,231 --> 00:00:42,616
+Wer 45 Jahre Vollzeit
+
+37
+00:00:42,616 --> 00:00:44,125
+zum Mindestlohn arbeitet, verdient
+
+38
+00:00:44,125 --> 00:00:45,847
+insgesamt rund 1,3 Millionen
+
+39
+00:00:45,847 --> 00:00:46,598
+Euro brutto.
+
+40
+00:00:46,719 --> 00:00:48,073
+Der reichste Deutsche: über
+
+41
+00:00:48,073 --> 00:00:49,222
+50 Milliarden Euro.
+
+42
+00:00:49,343 --> 00:00:50,051
+Der reichste Mensch der
+
+43
+00:00:50,051 --> 00:00:51,814
+Welt: rund 800 Milliarden.
+
+44
+00:00:51,933 --> 00:00:53,042
+Bei diesen Milliarden verläuft
+
+45
+00:00:53,042 --> 00:00:54,497
+die Kurve fast waagerecht.
+
+46
+00:00:54,497 --> 00:00:55,728
+Jeder weitere Euro bringt
+
+47
+00:00:55,728 --> 00:00:56,942
+kaum noch zusätzlichen Nutzen.
+
+48
+00:00:57,063 --> 00:00:57,924
+Nehmen wir an, eine
+
+49
+00:00:57,924 --> 00:00:59,277
+Studentin und ein Milliardär
+
+50
+00:00:59,277 --> 00:01:00,448
+bekommen morgen beide 10
+
+51
+00:01:00,448 --> 00:01:01,581
+Millionen Euro geschenkt.
+
+52
+00:01:01,701 --> 00:01:02,500
+Für die Studentin heißt
+
+53
+00:01:02,500 --> 00:01:04,100
+das: nie wieder Geldsorgen.
+
+54
+00:01:04,100 --> 00:01:05,277
+Ihr Nutzen steigt enorm.
+
+55
+00:01:05,397 --> 00:01:06,382
+Für den Milliardär ist
+
+56
+00:01:06,382 --> 00:01:07,489
+es höchstens ein Prozent
+
+57
+00:01:07,489 --> 00:01:08,766
+mehr vielleicht ein weiteres
+
+58
+00:01:08,766 --> 00:01:09,597
+Gemälde für den Flur
+
+59
+00:01:09,597 --> 00:01:10,831
+seiner Villa. Sein Leben
+
+60
+00:01:10,831 --> 00:01:11,605
+verändert sich kaum.
+
+61
+00:01:11,725 --> 00:01:13,634
+Gleiches Geld völlig unterschiedlicher
+
+62
+00:01:13,634 --> 00:01:14,000
+Nutzen.
+
+63
+00:01:14,120 --> 00:01:15,350
+Natürlich empfindet jeder Nutzen
+
+64
+00:01:15,350 --> 00:01:16,760
+anders. Das Modell zeigt
+
+65
+00:01:16,760 --> 00:01:17,930
+aber, nach welchem Prinzip
+
+66
+00:01:17,930 --> 00:01:18,567
+Geld wirkt.
+
+67
+00:01:18,688 --> 00:01:19,611
+Was denkst du: Ab
+
+68
+00:01:19,611 --> 00:01:20,412
+wie viel Geld bringt
+
+69
+00:01:20,412 --> 00:01:21,334
+dir mehr Geld kaum
+
+70
+00:01:21,334 --> 00:01:21,920
+noch etwas?
