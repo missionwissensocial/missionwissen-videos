@@ -1,0 +1,239 @@
+1
+00:00:00,000 --> 00:00:01,231
+Warum steht neben McDonald's
+
+2
+00:00:01,231 --> 00:00:01,969
+so oft ein Burger
+
+3
+00:00:01,969 --> 00:00:02,954
+King obwohl die beiden
+
+4
+00:00:02,954 --> 00:00:03,738
+Konkurrenten sind?
+
+5
+00:00:03,858 --> 00:00:04,597
+Stell dir eine lange
+
+6
+00:00:04,597 --> 00:00:05,581
+Straße vor, an der
+
+7
+00:00:05,581 --> 00:00:06,472
+hundert Leute wohnen.
+
+8
+00:00:06,593 --> 00:00:07,639
+Jeder geht zum Burgerladen,
+
+9
+00:00:07,639 --> 00:00:08,316
+der ihm am nächsten
+
+10
+00:00:08,316 --> 00:00:08,653
+ist.
+
+11
+00:00:08,772 --> 00:00:09,926
+Zwei Läden machen auf:
+
+12
+00:00:09,926 --> 00:00:10,727
+einer ein Viertel der
+
+13
+00:00:10,727 --> 00:00:11,650
+Straße vom linken Ende
+
+14
+00:00:11,650 --> 00:00:12,942
+entfernt, der andere ein
+
+15
+00:00:12,942 --> 00:00:13,705
+Viertel vom rechten.
+
+16
+00:00:13,826 --> 00:00:14,749
+Jeder bekommt die Hälfte
+
+17
+00:00:14,749 --> 00:00:15,615
+der Kunden.
+
+18
+00:00:15,734 --> 00:00:16,658
+Die Grenze zwischen ihren
+
+19
+00:00:16,658 --> 00:00:17,580
+Kunden liegt genau in
+
+20
+00:00:17,580 --> 00:00:18,318
+der Mitte zwischen den
+
+21
+00:00:18,318 --> 00:00:19,109
+beiden Läden.
+
+22
+00:00:19,228 --> 00:00:19,968
+Jetzt will der linke
+
+23
+00:00:19,968 --> 00:00:21,198
+Laden mehr Kunden und
+
+24
+00:00:21,198 --> 00:00:21,814
+rückt ein Stück zur
+
+25
+00:00:21,814 --> 00:00:22,114
+Mitte.
+
+26
+00:00:22,234 --> 00:00:22,922
+Dadurch ist er für
+
+27
+00:00:22,922 --> 00:00:23,711
+mehr Leute der nächste
+
+28
+00:00:23,711 --> 00:00:24,045
+Laden.
+
+29
+00:00:24,164 --> 00:00:24,995
+Die Grenze rutscht nach
+
+30
+00:00:24,995 --> 00:00:25,798
+rechts.
+
+31
+00:00:25,919 --> 00:00:26,750
+Der rechte hat jetzt
+
+32
+00:00:26,750 --> 00:00:28,135
+weniger Kunden also rückt
+
+33
+00:00:28,135 --> 00:00:28,995
+er auch Richtung Mitte.
+
+34
+00:00:29,114 --> 00:00:30,068
+So geht es weiter,
+
+35
+00:00:30,068 --> 00:00:30,838
+bis beide genau in
+
+36
+00:00:30,838 --> 00:00:32,046
+der Mitte nebeneinander stehen.
+
+37
+00:00:32,167 --> 00:00:32,875
+Jeder hat wieder die
+
+38
+00:00:32,875 --> 00:00:34,115
+Hälfte aber keiner kann
+
+39
+00:00:34,115 --> 00:00:34,826
+zurück.
+
+40
+00:00:34,945 --> 00:00:36,268
+Wer wegrückt, verliert Kunden
+
+41
+00:00:36,268 --> 00:00:36,841
+an den anderen.
+
+42
+00:00:36,960 --> 00:00:38,253
+Der Haken: Wer am
+
+43
+00:00:38,253 --> 00:00:39,360
+Ende der Straße wohnt,
+
+44
+00:00:39,360 --> 00:00:40,192
+läuft jetzt doppelt so
+
+45
+00:00:40,192 --> 00:00:41,130
+weit wie vorher.
+
+46
+00:00:41,250 --> 00:00:41,926
+Das nennt man das
+
+47
+00:00:41,926 --> 00:00:43,527
+Hotelling-Gesetz, nach dem Forscher
+
+48
+00:00:43,527 --> 00:00:44,590
+Harold Hotelling.
+
+49
+00:00:44,710 --> 00:00:45,695
+Es erklärt auch, warum
+
+50
+00:00:45,695 --> 00:00:46,924
+Eisdielen am Strand oder
+
+51
+00:00:46,924 --> 00:00:48,784
+Tankstellen oft nebeneinander stehen.
+
+52
+00:00:48,905 --> 00:00:49,920
+Bei McDonald's und Burger
+
+53
+00:00:49,920 --> 00:00:50,911
+King kommt noch dazu:
+
+54
+00:00:50,911 --> 00:00:51,895
+Beide wollen dorthin, wo
+
+55
+00:00:51,895 --> 00:00:52,997
+viele Leute vorbeikommen
+
+56
+00:00:53,118 --> 00:00:53,765
+und sie schauen sich
+
+57
+00:00:53,765 --> 00:00:54,688
+beim anderen ab, wo
+
+58
+00:00:54,688 --> 00:00:55,567
+sich ein Laden lohnt.
+
+59
+00:00:55,686 --> 00:00:56,548
+Darum landen sie so
+
+60
+00:00:56,548 --> 00:00:57,704
+oft Tür an Tür.
